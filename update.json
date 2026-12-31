@@ -1,0 +1,16 @@
+{
+  "version": "1.3.1",
+  "releaseNotes": "补天云课堂 1.3.1 版本更新",
+  "platforms": {
+    "windows-x64": {
+      "url": "https://gitee.com/liucheng270/nuaa-butian-classroom-releases/raw/main/releases/v1.3.1/补天云课堂-v1.3.1-Setup-win64.exe",
+      "fileName": "补天云课堂-v1.3.1-Setup-win64.exe",
+      "sha256": "156ba7876216cc1f38fe9d724a3613c2b9aa85ec117da55fb4002bc8de6d29ee"
+    },
+    "macos-arm64": {
+      "url": "https://gitee.com/liucheng270/nuaa-butian-classroom-releases/raw/main/releases/v1.3.1/补天云课堂-v1.3.1-Setup-macOS-arm64.dmg",
+      "fileName": "补天云课堂-v1.3.1-Setup-macOS-arm64.dmg",
+      "sha256": "4004b955d8dadacc70759b8aca5b958a2b1177e2cb062d273aa6f766fbda3766"
+    }
+  }
+}
