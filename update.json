@@ -5,12 +5,7 @@
     "windows-x64": {
       "url": "https://gitee.com/liucheng270/nuaa-butian-classroom-releases/raw/main/releases/v1.3.1/补天云课堂-v1.3.1-Setup-win64.exe",
       "fileName": "补天云课堂-v1.3.1-Setup-win64.exe",
-      "sha256": "156ba7876216cc1f38fe9d724a3613c2b9aa85ec117da55fb4002bc8de6d29ee"
-    },
-    "macos-arm64": {
-      "url": "https://gitee.com/liucheng270/nuaa-butian-classroom-releases/raw/main/releases/v1.3.1/补天云课堂-v1.3.1-Setup-macOS-arm64.dmg",
-      "fileName": "补天云课堂-v1.3.1-Setup-macOS-arm64.dmg",
-      "sha256": "4004b955d8dadacc70759b8aca5b958a2b1177e2cb062d273aa6f766fbda3766"
+      "sha256": "2c204fe583f51c3de83e771e779264178b9905938fa6eca111db2c3a1b94759b"
     }
   }
 }
